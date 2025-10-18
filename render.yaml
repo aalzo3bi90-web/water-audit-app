@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: water-audit-ai-lite
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run water_audit_app.py --server.address=0.0.0.0 --server.port=$PORT
+    autoDeploy: true
